@@ -63,7 +63,7 @@ Virtualbox, Cloudera, Github
 
 -Create table2 called super_heroes_power_data using below command:
 
-    create table super_heroes_power_data(hero_names string, Agility, string, AcceleratedHealing string, LanternPowerRing string, DimensionalAwareness 
+create table super_heroes_power_data(hero_names string, Agility, string, AcceleratedHealing string, LanternPowerRing string, DimensionalAwareness 
 string,ColdResistance  string, Durability string, Stealth  string, EnergyAbsorption  string, Flight string) row format delimited fields terminated by 
 ',' stored as textfile;
 
