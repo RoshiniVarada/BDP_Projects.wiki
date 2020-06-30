@@ -1,22 +1,27 @@
-## **Case3_HIVE_UseCase**
-
 # **Team Members and collaboration:**
 
 **Roshini varada         --Facebook Mutual Friends**
+
 **Zakari, Abdulmuhaymin  --Youtube analysis**
+
 **Sarika Reddy Kota      -- Hive Use case**
+
 **Pallavi Arikatla       -- Solr use case**
 
 # **Objective:**
  
   i)To Create Hive Table and perform queries for Use case based on Superheroes data set
+
  ii)To Use built-in functions in the queries
+
 iii)To Perform 10 intuitive questions in Data set
 
 # **Introduction:**
 
-* hive is a warehouse system that is used to store structured data on HDFS.
+* Hive is a warehouse system that is used to store structured data on HDFS.
+
 * Hive is similar to SQL and used for reading writing and managing the large datasets which are stored in Hadoop. 
+
 * Hive uses HiveQL to implement the queries.
 
 # **Software Required:**
@@ -29,11 +34,7 @@ Virtualbox, Cloudera, Github
 
   Hive 
 
--Creating database called hivedb in hive using below command:
-
-  create database hivedb;
-
--After creating the database, we have to use the same database for creating the table using below command:
+-Using Hive database for creating the table using below command:
 
   use hivedb;
 
@@ -76,11 +77,11 @@ string,ColdResistance  string, Durability string, Stealth  string, EnergyAbsorpt
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/creating_loading_table2.PNG)
 
-- Now performing 10 queries in Hive.
+### **Now performing 10 queries in Hive.**
 
 ## **Query1:**
 
-To get the total weight of all the heroes whose height is greater than 100
+To get the total weight of all the heroes whose height is greater than 100 using builtin function sum.
 
 Select sum(weight) from super_heroes where height>100;
 
@@ -96,7 +97,7 @@ Select name,height from super_heroes order by height desc limit 10;
 
 ## **Query3:**
 
-Concatinate the gender and height of heroes who has no hair color.
+Concatenate the gender and height of heroes who has no hair color using builtin function concat.
 
 Select concat(gender,"--",height) from super_heroes where haircolor="No Hair";
 
@@ -104,7 +105,7 @@ Select concat(gender,"--",height) from super_heroes where haircolor="No Hair";
 
 ## **Query4:**
 
-Getting the average height of the heroes whose gender is female.
+Getting the average height of the heroes whose gender is female using builtin function avg.
 
 Select avg(height) from super_heroes where gender="Female";
 
