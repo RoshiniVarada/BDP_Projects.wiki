@@ -1,29 +1,29 @@
-# **Case3_HIVE_UseCase**
+## **Case3_HIVE_UseCase**
 
-## **Team Members and collaboration:**
+# **Team Members and collaboration:**
 
 **Roshini varada         --Facebook Mutual Friends**
 **Zakari, Abdulmuhaymin  --Youtube analysis**
 **Sarika Reddy Kota      -- Hive Use case**
 **Pallavi Arikatla       -- Solr use case**
 
-## **Objective:**
+# **Objective:**
  
   i)To Create Hive Table and perform queries for Use case based on Superheroes data set
  ii)To Use built-in functions in the queries
 iii)To Perform 10 intuitive questions in Data set
 
-## **Introduction:**
+# **Introduction:**
 
 * hive is a warehouse system that is used to store structured data on HDFS.
 * Hive is similar to SQL and used for reading writing and managing the large datasets which are stored in Hadoop. 
 * Hive uses HiveQL to implement the queries.
 
-## **Software Required:**
+# **Software Required:**
 
 Virtualbox, Cloudera, Github
 
-## **Implementation:**
+# **Implementation:**
 
 -To enter into Hive
 
@@ -78,7 +78,7 @@ string,ColdResistance  string, Durability string, Stealth  string, EnergyAbsorpt
 
 - Now performing 10 queries in Hive.
 
-**Query1:**
+## **Query1:**
 
 To get the total weight of all the heroes whose height is greater than 100
 
@@ -86,7 +86,7 @@ Select sum(weight) from super_heroes where height>100;
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_1.PNG)
 
-**Query2:**
+## **Query2:**
 
 To get the name and height of heroes order by height.
 
@@ -94,7 +94,7 @@ Select name,height from super_heroes order by height desc limit 10;
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_2.PNG)
 
-**Query3:**
+## **Query3:**
 
 Concatinate the gender and height of heroes who has no hair color.
 
@@ -102,7 +102,7 @@ Select concat(gender,"--",height) from super_heroes where haircolor="No Hair";
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_3.PNG)
 
-**Query4:**
+## **Query4:**
 
 Getting the average height of the heroes whose gender is female.
 
@@ -110,7 +110,7 @@ Select avg(height) from super_heroes where gender="Female";
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_4.PNG)
 
-**Query5:**
+## **Query5:**
 
 To Print name of the heroes whose height is between 150 and 160.
 
@@ -118,7 +118,7 @@ Select name from super_heroes where height between 150 and 160;
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_5.PNG)
 
-**Query6:**
+## **Query6:**
 
 To print the Gender of the Heroes.
 
@@ -126,7 +126,7 @@ Select gender, case when gender = 'Male' then 'male_gender' else 'female_gender'
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_6.PNG)
 
-**Query7:**
+## **Query7:**
 
 writing a join query to join two tables super_heroes and super_heroes_power_data and print the selected columns from two tables.
 
@@ -148,7 +148,7 @@ Select *from joined_table;
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_8.PNG)
 
-**Query9:**
+## **Query9:**
 
 Get count of heroes whose height is between 170 and 200, weight is between 50 and 100.
 
@@ -156,7 +156,7 @@ Select count(id) from super_heroes where (height between 170 and 200) and (weigh
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_9.PNG)
 
-**Query10:**
+## **Query10:**
 
 Get name of the heroes in which publisher includes 'Comics'.
 
