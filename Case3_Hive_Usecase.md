@@ -166,7 +166,7 @@ select name from super_heroes where publisher like '%comics%';
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_10.PNG)
 
 
-Links of other Cases:
+## **Links of other Cases:**
 
 Use-case1 -FacebookMutualFriends:
 
