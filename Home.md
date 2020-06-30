@@ -12,9 +12,9 @@
 
 ### Use-case2
 
-**Project-link**-
+**Project-link**-https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case2-YouTubeAnalysis
 
-**Wiki-link**-
+**Wiki-link**-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case2-YouTubeAnalysis
 
 
 ### Use-case3
