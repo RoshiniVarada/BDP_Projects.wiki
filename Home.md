@@ -19,7 +19,7 @@
 
 ### Use-case3
 
-**Project-link**-
+**Project-link**- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case3_HiveUseCase
 
 **Wiki-link**- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
 
