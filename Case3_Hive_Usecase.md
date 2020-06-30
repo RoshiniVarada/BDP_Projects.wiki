@@ -1,4 +1,4 @@
-**# Case3_HIVE_UseCase**
+# **Case3_HIVE_UseCase**
 
 ## **Team Members and collaboration:**
 
@@ -7,7 +7,7 @@
 **Sarika Reddy Kota      -- Hive Use case**
 **Pallavi Arikatla       -- Solr use case**
 
-## ** Objective:**
+## **Objective:**
  
   i)To Create Hive Table and perform queries for Use case based on Superheroes data set
  ii)To Use built-in functions in the queries
