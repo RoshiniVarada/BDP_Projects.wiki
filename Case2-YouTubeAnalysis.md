@@ -33,9 +33,9 @@ Project-link- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case3_Hi
 Wiki-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
 
 Use-case4- Solr_Usecase
-Project-link-
+Project-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
 
-Wiki-link-
+Wiki-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
 
 
 ***
@@ -61,17 +61,17 @@ In this case, the team will make analytics and studies on top of a youtube datas
 
 This dataset was dragged from youtube, and it has many columns. We will be focusing on several columns from this dataset that serve our purpose of solving the required tasks or cases.
 The columns description are can be represented as the following:
-* > `Column 1: Video id of 11 characters.
-* > Column 2: uploader of the video
-* > Column 3: Interval between the day of establishment of YouTube and the date of uploading of the video.
-* > Column 4: Category of the video.
-* > Column 5: Length of the video.
-* > Column 6: Number of views for the video.
-* > Column 7: Rating on the video.
-* > Column 8: Number of ratings given for the video
-* > Column 9: Number of comments done on the videos.
-* > Column 10: Related video ids with the uploaded video.
-`
+*  Column 1: Video id of 11 characters.
+*  Column 2: uploader of the video
+*  Column 3: Interval between the day of establishment of YouTube and the date of uploading of the video.
+*  Column 4: Category of the video.
+*  Column 5: Length of the video.
+*  Column 6: Number of views for the video.
+*  Column 7: Rating on the video.
+*  Column 8: Number of ratings given for the video
+*  Column 9: Number of comments done on the videos.
+*  Column 10: Related video ids with the uploaded video.
+
 ### Problem Statement 1:
 in this segment of the tasks, the team should work on a Hadoop job that built on top of the famous MapReduce approach to try extracting the top 5 categories with the maximum number of videos uploaded, and this is according to the dataset we have available.
 
