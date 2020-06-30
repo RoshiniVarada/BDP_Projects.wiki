@@ -17,14 +17,14 @@
 **Wiki-link**-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case2-YouTubeAnalysis
 
 
-### Use-case3
+### Use-case3- Hive_UseCase
 
 **Project-link**- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case3_HiveUseCase
 
 **Wiki-link**- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
 
 
-### Use-case4
+### Use-case4- Solr_Usecase
 
 **Project-link**-
 
