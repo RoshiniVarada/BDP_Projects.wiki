@@ -30,48 +30,48 @@ Virtualbox, Cloudera, Github
 
 # **Implementation:**
 
-> To enter into Hive
+``To enter into Hive
 
   Hive 
 
-> Using Hive database for creating the table using below command:
+`` Using Hive database for creating the table using below command:
 
   use hivedb;
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/entering_hive.PNG)
 
-> we have chosen Super_heroes dataset for this Use case
+`` we have chosen Super_heroes dataset for this Use case
 
-> Create a table1 called super_heroes:
+`` Create a table1 called super_heroes:
 
    create table heroes_info(id int, name string, gender string, eyecolor string, race string, haircolor string, height int, publisher string, skincolor string, alignment string, weight int) row format delimited fields terminated by ‘,’ stored as textfile;
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/creating_table1.PNG)
 
-> Load the heroes_information.csv into the newly created table super_heroes
+`` Load the heroes_information.csv into the newly created table super_heroes
 
    load data local inpath‘/home/cloudera/Downloads/heroes_information’ into table super_heroes; 
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/table1_loading.PNG)
 
-> Now check the super_heroes table whether data has been loaded into table using below command: 
+`` Now check the super_heroes table whether data has been loaded into table using below command: 
 
-> select * from heroes_info;
+`` select * from heroes_info;
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/displaying_table1.PNG)
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/displaytable1_output.PNG)
 
-> Create table2 called super_heroes_power_data using below command:
+`` Create table2 called super_heroes_power_data using below command:
 
 create table super_heroes_power_data(hero_names string, Agility, string, AcceleratedHealing string, LanternPowerRing string, DimensionalAwareness 
 string,ColdResistance  string, Durability string, Stealth  string, EnergyAbsorption  string, Flight string) row format delimited fields terminated by 
 ',' stored as textfile;
 
-> Load the super_hero_powers.csv into the newly created table super_heroes_power_data:
+`` Load the super_hero_powers.csv into the newly created table super_heroes_power_data:
 
     load data local inpath‘/home/cloudera/Downloads/super_hero_powers’ into table super_heroes_power_data; 
 
-> Check the super_heroes_power_data table whether the data has been loaded into table using below command:
+`` Check the super_heroes_power_data table whether the data has been loaded into table using below command:
 
     select * from super_heroes_power_data
 
