@@ -2,7 +2,7 @@
 
 ## Four use cases
 
-### Use-case1
+### Use-case1 -FacebookMutualFriends
 
 **Project-link** -https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case1-FacebookMutualFriends
 
@@ -10,7 +10,7 @@
 
 
 
-### Use-case2
+### Use-case2-YouTubeAnalysis
 
 **Project-link**-https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case2-YouTubeAnalysis
 
@@ -22,6 +22,7 @@
 **Project-link**-
 
 **Wiki-link**-
+
 
 ### Use-case4
 
