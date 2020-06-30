@@ -61,7 +61,7 @@ Virtualbox, Cloudera, Github
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/displaying_table1.PNG)
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/displaytable1_output.PNG)
 
--Create table2 called super_heroes_power_data
+-Create table2 called super_heroes_power_data using below command:
 
     create table super_heroes_power_data(hero_names string, Agility, string, AcceleratedHealing string, LanternPowerRing string, DimensionalAwareness 
 string,ColdResistance  string, Durability string, Stealth  string, EnergyAbsorption  string, Flight string) row format delimited fields terminated by 
