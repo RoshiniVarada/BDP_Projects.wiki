@@ -166,6 +166,28 @@ select name from super_heroes where publisher like '%comics%';
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_10.PNG)
 
 
+Links of other Cases:
+
+Use-case1 -FacebookMutualFriends
+Project-link -https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case1-FacebookMutualFriends
+
+Wiki-link-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case1-FacebookMutualFriends
+
+Use-case2-YouTubeAnalysis
+Project-link-https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case2-YouTubeAnalysis
+
+Wiki-link-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case2-YouTubeAnalysis
+
+Use-case3- Hive_UseCase
+Project-link- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case3_HiveUseCase
+
+Wiki-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
+
+Use-case4- Solr_Usecase
+Project-link-
+
+Wiki-link-
+
 
 
 
