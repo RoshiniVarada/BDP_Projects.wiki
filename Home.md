@@ -21,7 +21,7 @@
 
 **Project-link**-
 
-**Wiki-link**-
+**Wiki-link**- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
 
 
 ### Use-case4
