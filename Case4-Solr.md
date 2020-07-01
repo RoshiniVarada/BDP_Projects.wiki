@@ -218,6 +218,12 @@ I have almost faced no challenges during the process of execution. Entire proced
 
 ***
 
+## MILESTONES AND INTEGRATION OF THE PROJECT.
+
+As there is no dependency with each other's split up work, the work went effective without any issues and we have successfully accomplished the tasks taken.
+
+***
+ 
 ### Video Link:
 
     https://www.youtube.com/watch?v=3hVNnasr6UQ
