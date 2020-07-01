@@ -48,6 +48,7 @@ The below diagram represents how the input transforms in each and every phase.
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/3.PNG)
 
 
+# Implementation
 
 1.Create a new project and add necessary jar files.
 
@@ -59,30 +60,32 @@ The below diagram represents how the input transforms in each and every phase.
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/10.PNG)
 
 
-# Input 
+###  Input 
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/2.PNG)
 
 The input indicates 5 people A,B,C,D,E with their respective friends.Each are seperated by tab spaces.
 
+# Program
 
-# MainMethod:
+
+### MainMethod:
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/4.PNG)
 
-# Mappercode
+### Mappercode
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/5.PNG)
 
-# Reducercode
+### Reducercode
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/6.PNG)
 
-# Creating Configuration in eclipse
+### Creating Configuration in eclipse
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/7.PNG)
 
-# Setting arguments input and output
+### Setting arguments input and output
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/8.PNG)
 
@@ -96,7 +99,7 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/10.PNG)
 
 
-Steps to view the output in HUE Browser
+# Steps to view the output in HUE Browser
 
 5.Now export the project in to jar file in the eclipse
 
