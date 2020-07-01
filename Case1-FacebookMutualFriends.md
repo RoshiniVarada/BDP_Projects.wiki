@@ -11,12 +11,12 @@ Sarika Reddy Kota -- Hive Use case
 Pallavi Arikatla -- Solr use case
 
 
-# Objective:
+# Idea:
 
-To identify the Mutual Friends of two people in a unit with the help of map-reduce.
+To identify the Mutual Friends of two people in a network with the help of map-reduce. The Map reduce algorithm has two functions map() and reduce() functions where the mapper takes key as the person and value as his list friends. The mapper emits outputs with sets of key value pairs where pair of users becomes the key and the combined list of sets of friends becomes the value. This will be given as an input to the reducer which will intersect the both sets to identify the common friends.
 
 
-# Idea or the real time scenario:
+# Usage or the real time scenario:
 
 Facebook or the other social networking sites identifies the mutual friends between people.Whenever we visit somebody's profile the mutual contacts for the both profiles will be displayed.
 
@@ -24,8 +24,9 @@ Facebook or the other social networking sites identifies the mutual friends betw
 
 If A and B has C,D as their common friends,If A visits B's profile A can identify C,D as their mutual friends and vice versa.
 
+# Approach and solution: 
 
-# Flow Chart or Pictorial Representation:
+## Flow Chart or Pictorial Representation:
 
 1.The identification of mutual friends for a unit takes place in 5 phases.They are
 
@@ -44,12 +45,12 @@ The below diagram represents how the input transforms in each phase.
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/1.PNG)
 
 
-# Algorithm:
+## Algorithm:
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/3.PNG)
 
 
-# Implementation
+## Implementation
 
 1.Create a new project and add necessary jar files.
 
@@ -69,7 +70,7 @@ The below diagram represents how the input transforms in each phase.
 The input indicates 5 people A,B,C,D,E with their respective friends.Each are seperated by tab spaces.
 
 
-# Program
+## Program
 
 
 ### MainMethod:
@@ -84,11 +85,11 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/6.PNG)
 
-### Creating Configuration in eclipse
+## Creating Configuration in eclipse
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/7.PNG)
 
-### Setting arguments input and output
+## Setting arguments input and output
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/8.PNG)
 
@@ -138,7 +139,7 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 
 
-**Link for YouTube Video**
+# Link for YouTube Video
 
 https://youtu.be/KmpgsL1s_So
 
