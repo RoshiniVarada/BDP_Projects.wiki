@@ -29,3 +29,8 @@
 **Project-link**- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case4_Solr%20usecase
 
 **Wiki-link**- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
+
+
+**YouTube Link**
+
+https://youtu.be/KmpgsL1s_So
