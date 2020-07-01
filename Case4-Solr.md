@@ -130,6 +130,8 @@
 
      Searches for 'Angel' in index NAME_I without 'black' as Hair_color in that row.
 
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q4%20NOT.PNG)
+
 ### Query 5:
 
     * **Wildcard**: Searches for a particular word start in a string.
@@ -187,12 +189,15 @@
 
       Displays only Skin_color field.
 
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q11%20facet%20skin.PNG)
+
       &facet=Female
       &facet.field=Height_I
 
       Displays only Height_I field.
 
-      
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q%2010%20facet.PNG)
+
 
      
 
