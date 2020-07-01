@@ -145,13 +145,18 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/17.PNG)
 
+### Integration and Milestones
 
-# Link for YouTube Video
+Luckily there are no issues with the group in splitting the work and since all the cases are independent from each other there are no difficulties faced in this point.
+
+# Links
+
+## Link for YouTube Video
 
 https://youtu.be/KmpgsL1s_So
 
 
-# Team Members Links
+## Team Members Links
 
 Use-case1 -FacebookMutualFriends
 
