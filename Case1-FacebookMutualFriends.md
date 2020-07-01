@@ -15,13 +15,14 @@ Pallavi Arikatla -- Solr use case
 
 To identify the Mutual Friends of two people in a unit with the help of map-reduce.
 
+
 # Idea or the real time scenario:
 
 Facebook or the other social networking sites identifies the mutual friends between people.Whenever we visit somebody's profile the mutual contacts for the both profiles will be displayed.
 
 ### Example:
 
-If A and B has C,D as their common friends,If A visits B's profile A can identify C,D as their mutual friends and viceversa.
+If A and B has C,D as their common friends,If A visits B's profile A can identify C,D as their mutual friends and vice versa.
 
 
 # Flow Chart or Pictorial Representation:
@@ -38,7 +39,7 @@ d.Shuffle
 
 e.Reduce
 
-The below diagram represents how the input transforms in each and every phase.
+The below diagram represents how the input transforms in each phase.
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/1.PNG)
 
@@ -55,6 +56,7 @@ The below diagram represents how the input transforms in each and every phase.
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/9.PNG)
 
+
 2.Create a folder structure in the eclipse with input and output folders.
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/10.PNG)
@@ -65,6 +67,7 @@ The below diagram represents how the input transforms in each and every phase.
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/2.PNG)
 
 The input indicates 5 people A,B,C,D,E with their respective friends.Each are seperated by tab spaces.
+
 
 # Program
 
@@ -105,6 +108,7 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/12.PNG)
 
+
 6.Now load the input data into the hdfs using the command
 
 "hadoop fs -put facebookinput.txt  project1/input"
@@ -114,9 +118,11 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/14.PNG)
 
+
 8.Now run the jar file that is generated in the eclipse using the following command.
 
 "hadoop jar FacebookFriends.jar FaceBookMutualFriends project1/input  project1/output"
+
 
 9.Then the output can be viewed in the hue browser as follows.
 
@@ -127,32 +133,42 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 # Challenges faced
 
-1.I have 
+1.
+
+
+
+
+**Link for YouTube Video**
+
+https://youtu.be/KmpgsL1s_So
 
 
 # Team Members Links
 
-
-
 Use-case1 -FacebookMutualFriends
+
 Project-link -https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case1-FacebookMutualFriends
 
 Wiki-link-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case1-FacebookMutualFriends
 
 Use-case2-YouTubeAnalysis
+
 Project-link-https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case2-YouTubeAnalysis
 
 Wiki-link-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case2-YouTubeAnalysis
 
 Use-case3- Hive_UseCase
+
 Project-link- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case3_HiveUseCase
 
 Wiki-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
 
 Use-case4- Solr_Usecase
+
 Project-link- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case4_Solr%20usecase
 
 Wiki-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
+
 
 
 
