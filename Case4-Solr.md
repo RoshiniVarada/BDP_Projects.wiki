@@ -4,25 +4,25 @@
 
 ## TEAM MEMBERS AND CONTRIBUTION
 
-* _Roshini varada --Facebook Mutual Friends_
+* Roshini varada --Facebook Mutual Friends
 
    Project link -- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case1-FacebookMutualFriends
 
    Wiki link -- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case1-FacebookMutualFriends
 
-* _Zakari, Abdulmuhaymin --Youtube analysis_
+* Zakari, Abdulmuhaymin --Youtube analysis
 
    Project link -- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case2-YouTubeAnalysis
 
    Wiki link -- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case2-YouTubeAnalysis
 
-* _Sarika Reddy Kota -- Hive Use case_
+* Sarika Reddy Kota -- Hive Use case
 
    Project link -- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case3_HiveUseCase
 
    Wiki link -- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
 
-* _Pallavi Arikatla -- Solr use case_
+* Pallavi Arikatla -- Solr use case
 
    Project link -- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
 
@@ -90,15 +90,108 @@
 
     * Now you are ready to run the queries.
 
-### Queries:
+***
 
-    * Keyword matching: Searches for a particular word in the entire index and displays that data present in the entire dataset.
+## QUERIES:
+
+### Query 1:
+
+    * **Keyword matching**: Searches for a particular word in the entire index and displays that data present in the entire dataset.
 
       Eye_color: blue
 
 ![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q1%20keyword%20matching1.PNG)
 
-    * 
+### Query 2:
+
+    * **AND**: Searches for both the phrases.
+
+      Hair_color: "No Hair" AND Publisher_I: "DC Comics"
+  
+      Searches for 'No Hair' in Hair_color index and 'DC Comics' in Publisher_I index simultaneously.
+
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q2%20keyword%20matching1(AND).PNG)
+
+### Query 3:
+
+    * **OR**: Searches for either of the phrases.
+
+      Hair_color:"No Hair" AND Publisher_I:"DC Comics" OR Eye_color:blue
+
+      Searches for 'No Hair' in Hair_color index and 'DC Comics' in Publisher_I index OR 'Blue' in Eye_color index.
+
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q3%20keyword%20AND%20OR.PNG)
+
+### Query 4:
+
+    * **NOT**: Searches for a keyword in a index with a NOT limitation.
+    
+     NAME_I:Angel -Hair_color:black
+
+     Searches for 'Angel' in index NAME_I without 'black' as Hair_color in that row.
+
+### Query 5:
+
+    * **Wildcard**: Searches for a particular word start in a string.
+
+     Eye_color:yellow*
+
+     Searches for any word starting with 'yellow' in index Eye_color.
+ 
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q5%20wildcard1.PNG)
+
+### Query 6:
+    * **Proximity**: Searches for word within proximity range.
+
+      Hair_color:"Blond"~1
+ 
+      Searches for 'Blond' in Hair_color within 1 word from each other.
+
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q6%20proximity.PNG)
+
+### Query 7:
+    * **Boolean multiple clauses:** A Boolean query contains multiple queries to work on.
+
+    (+agility_I:TRUE +agility_I:(FALSE faceting)) OR (+Lantern_Power_Ring:TRUE +Lantern_Power_Ring:(TRUE faceting))
+
+     OR operation means that the clauses are optional.
+
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q7%20boolean%20multiple%20clauses.PNG)
+
+### Query 8:
+
+    * **Boosted**: Creates importance of for a particular searched word. It prioritizes the searched content as per the boosting factor.
+
+      Dimensional_Awareness:(TRUE^10 TRUE)
+
+     It prioritizes TRUE to ^10 times in Dimensional_Awareness. The operand '^' helps in prioritizing the content.
+
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q8%20boosted.PNG)
+
+### Query 9:
+
+    * **Range**: Allows to match fields and displays output with in the specifies upper and lower limit.
+
+      Weight_I: [95.0 TO *]
+
+      The above query helps in printing the data containing Weight_I above 95.0.
+
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q9%20range.PNG)
+
+### Query 10:
+
+    * **Facet**: Determines unique terms in a specified field.
+
+      &facet=True
+      &facet.field=Skin_color
+
+      Displays only Skin_color field.
+
+      &facet=Female
+      &facet.field=Height_I
+
+      Displays only Height_I field.
+
       
 
      
