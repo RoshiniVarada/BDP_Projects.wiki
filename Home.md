@@ -24,6 +24,8 @@
 
 **Wiki-link**- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
 
+**Video-Link** - https://www.youtube.com/watch?v=IrAQbSUNu9U
+
 
 ### Use-case4- Solr_Usecase
 
