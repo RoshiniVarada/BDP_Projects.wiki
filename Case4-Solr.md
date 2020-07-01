@@ -211,17 +211,29 @@ Apache Solr is one such open source platform which provides search and index rep
 ![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q%2010%20facet.PNG)
 
 * Time of execution:
+
 As I have worked on single dataset at a time, execution takes no mean time. And the execution time usually be dependent on the indexes result.
+
 Query 1: 1.83ms
+
 Query 2: 2.45ms
+
 Query 3: 3.02ms
+
 Query 4: 2.55ms
+
 Query 5: 2.85ms
+
 Query 6: 3.38ms
+
 Query 7: 4.61ms
+
 Query 8: 4.26ms
+
 Query 9: 4.91ms
+
 Query 10: 5.61ms
+
 Execution of all these queries can happen in less than a minute. Hence this can be a effective word search method.
 
 ***
