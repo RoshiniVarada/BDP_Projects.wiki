@@ -8,7 +8,7 @@
 
 **Pallavi Arikatla       -- Solr use case**
 
-# **Objective:**
+# **Idea:**
  
   i)To Create Hive Table and perform queries for Use case based on Superheroes data set
 
@@ -16,7 +16,7 @@
 
 iii)To Perform 10 intuitive questions in Data set
 
-# **Introduction:**
+# **Usage of Project:**
 
 * Hive is a warehouse system that is used to store structured data on HDFS.
 
@@ -165,6 +165,13 @@ select name from super_heroes where publisher like '%comics%';
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case3_HiveUseCase/screenshots/query_10.PNG)
 
+## **Challenges:**
+
+ As Hive does not support subqueries in a SELECT statement, it was difficult for me while writing queries using 2 tables columns
+
+## **Integration:**
+
+We could successfully complete this project, which has four use cases. As there are 4 Use cases we have chosen based our choice and worked accordingly so, it was not difficult as we have worked independently.  
 
 ## **Links of other Cases:**
 
