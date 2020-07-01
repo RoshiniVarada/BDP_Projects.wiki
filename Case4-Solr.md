@@ -212,6 +212,11 @@ Apache Solr is one such open source platform which provides search and index rep
 
 ***
 
+## CHALLENGES FACED:
+
+I have almost faced no challenges during the process of execution. Entire procedure went efficiently without any obstacles. The only issue I have faced is while loading Datasets to the Solr interface. Although the issue is not so problematic, it consumes time if your schema isn’t edited properly. Paying attention while configuring schema for large dataset helps.
+
+***
 
 ### Video Link:
 
