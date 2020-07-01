@@ -40,6 +40,18 @@
 
 ***
 
+## IDEA OF THE PROJECT
+
+Idea of the project is to apply concepts learnt in Big-Data-Programming so far in real-time. Hadoop is a open source platform to store immense amount of data and to run numerous applications on cluster commodities. In this project we apply different concepts like MapReduce, Hive and Solr to work on that massive data and make task simpler.
+
+***
+
+## USAGE OF PROJECT IN REAL-TIME
+
+Apache Solr is one such open source platform which provides search and index replication. It is built using Apache lucene which makes it scalable. It works for multiple sites, because it can index the entire data and search the information in several websites and returns all the relevant recommendations for the searched content. Solr aids you to effortlessly create search engines which searches websites, databases and documents. Hence it is an effective way to work on large data in real-time.
+
+***
+
 ## IMPLEMENTATION:
 
    *  Open a new terminal in cloudera.
@@ -199,6 +211,8 @@
 ![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/project_based_exam/Documentation/4%20q%2010%20facet.PNG)
 
 ***
+
+
 ### Video Link:
 
     https://www.youtube.com/watch?v=3hVNnasr6UQ
