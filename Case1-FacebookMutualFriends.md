@@ -134,9 +134,16 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 # Challenges faced
 
-1.
+1.The coding part was almost but faced the json mapping error because there was no default constructor in the program which was later solved by downloading and adding two external jar files to the project.
+
+**Error:**
+
+![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/16.PNG)
 
 
+**Added Jar files to resolve the error:**
+
+![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case1-FacebookMutualFriends/Screenshots/17.PNG)
 
 
 # Link for YouTube Video
