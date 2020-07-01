@@ -8,6 +8,7 @@
 
 **Wiki-link**-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case1-FacebookMutualFriends
 
+**Video Link**- https://youtu.be/KmpgsL1s_So
 
 
 ### Use-case2-YouTubeAnalysis
@@ -31,6 +32,3 @@
 **Wiki-link**- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
 
 
-**YouTube Link**
-
-https://youtu.be/KmpgsL1s_So
