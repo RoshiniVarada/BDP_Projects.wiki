@@ -13,7 +13,7 @@ Pallavi Arikatla -- Solr use case
 
 # Idea:
 
-To identify the Mutual Friends of two people in a network with the help of map-reduce. The Map reduce algorithm has two functions map() and reduce() functions where the mapper takes key as the person and value as his list friends. The mapper emits outputs with sets of key value pairs where pair of users becomes the key and the combined list of sets of friends becomes the value. This will be given as an input to the reducer which will intersect the both sets to identify the common friends.
+To identify the Mutual Friends of two people in a network with the help of map-reduce. The Map reduce algorithm has two functions map() and reduce() functions where the mapper takes key as the person and value as his list of friends. The mapper emits the outputs with sets of key value pairs where pair of users becomes the key and the combined list of sets of their friends becomes the value. This will be given as an input to the reducer which will perform intersection of the both sets to identify the common friends.
 
 
 # Usage or the real time scenario:
