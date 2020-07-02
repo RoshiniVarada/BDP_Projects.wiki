@@ -134,7 +134,7 @@ The input indicates 5 people A,B,C,D,E with their respective friends.Each are se
 
 # Challenges faced
 
-1.The coding part was almost but faced the json mapping error because there was no default constructor in the program which was later solved by downloading and adding two external jar files to the project.
+1.The coding part was almost fine but faced the json mapping error because there was no default constructor in the program which was later solved by downloading and adding two external jar files to the project.
 
 **Error:**
 
